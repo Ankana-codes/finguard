@@ -1,10 +1,10 @@
-# 🛡️ FinShield — AI-Powered Financial Risk Assessment
+# 🛡️ FinGuard - AI-Powered Financial Risk Assessment
 
-FinShield is an AI/ML-based financial risk assessment system that predicts an individual's financial risk level using key personal finance indicators.
+FinGuard is an AI/ML-based financial risk assessment system that predicts an individual's financial risk level using key personal finance indicators.
 
 ## 📌 Project Overview
 
-FinShield uses a Machine Learning model to classify financial risk into three categories:
+FinGuard uses a Machine Learning model to classify financial risk into three categories:
 
 - 🟢 Low Risk
 - 🟡 Moderate Risk
@@ -50,7 +50,7 @@ Model performance was further evaluated using:
 
 ## 🖥️ Interactive Application
 
-FinShield includes an interactive interface built using **Gradio**.
+FinGuard includes an interactive interface built using **Gradio**.
 
 Users can enter their financial information and receive:
 
@@ -73,8 +73,8 @@ Users can enter their financial information and receive:
 ## 📂 Project Structure
 
 ```text
-FinShield/
+FinGuard/
 │
-├── FinShield_01_FinancialDataExploration.ipynb
+├── FinGuard_01_FinancialDataExploration.ipynb
 │
 └── README.md
